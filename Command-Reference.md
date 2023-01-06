@@ -1,0 +1,12 @@
+* "clear" | "cs" => clear
+* "penup" | "pu" =>  pen up
+* "pendown" | "pd" =>  pen down,
+* "setcolor" | "sc" =>  set color (`sc 255 255 255`)
+* "forward" | "fd" =>  forward
+* "back" | "bk" => back
+* "right" | "rt" => right
+* "left" | "lt" =>  right
+* "repeat" | "rp" => repeat `repeat [ ]`,
+* "to" => create function,
+* "end" => end function,
+* "if" => if (`if [ .. ]`),
