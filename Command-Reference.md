@@ -1,7 +1,10 @@
 * "clear" | "cs" => clear
+* "setpensize" | "ps" => set pen size
 * "penup" | "pu" =>  pen up
 * "pendown" | "pd" =>  pen down,
 * "setcolor" | "sc" =>  set color (`sc 255 255 255`)
+* "circle" | "ci" => draw a circle given a radius (`ci 30`). center is current position.
+* "arc" => draw an arc given a radius and angle span (`arc 30 10` - draws 30 degree worth of the circle, with a radius 10). center is current position.
 * "forward" | "fd" =>  forward
 * "back" | "bk" => back
 * "right" | "rt" => right
